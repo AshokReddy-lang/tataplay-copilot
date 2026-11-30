@@ -17,7 +17,7 @@ All data is synthetic and is created by `generate_data.py`. Every language-model
 7. `python src/a3_recharges.py`
 8. `python src/a4_database_queries.py`
 9. `python src/b1_frame_split_leakage.py`
-10. `python src/b2_preprocess_baselines.py`
+10. `python src/b2_preprocess_baseline.py`
 11. `python src/b3_tune.py`
 12. `python src/b4_threshold_test.py`
 13. `python src/b5_explain_save.py`
