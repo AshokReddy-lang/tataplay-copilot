@@ -8,7 +8,7 @@ All data is synthetic and is created by `generate_data.py`. Every language-model
 
 ## Reproduce
 
-1. 'py -3.11 -m venv .venv'
+1. py -3.11 -m venv .venv
 2. `.venv\Scripts\activate` (on Mac/Linux: `source .venv/bin/activate`)
 3. `pip install -r requirements.txt`
 4. `python generate_data.py`
